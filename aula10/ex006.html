@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eventos DOM</title>
+    <style>
+        div#area {
+            font: normal 20pt arial;
+            background-color: rgb(14, 215, 14);
+            color: white;
+            width: 200px;
+            height: 200px;
+            line-height: 200px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div id="area" onclick="clicar()" onmouseenter="entrar()>
+        interaja... 
+    </div>
+
+    <script>
+        var a = window.document.getElementById('area')
+        a.addEventListener('cli
+
+        function clicar(){
+           a.innerText = 'clicouu!'
+           a.style.background = 'red'
+        }
+        function entrar() {
+            a.innerText = 'entrrou!'
+        }
+        function sair() {
+            a.innerText = 'saiu!'
+            a.style.background = 'blue'
+        }
+    </script>
+</body>
+</html>
